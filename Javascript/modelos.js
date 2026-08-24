@@ -128,3 +128,72 @@ if (menuToggle && navMenu) {
         });
     });
 }
+
+
+// ==========================================
+// RENDERIZAÇÃO DE VIATURAS CADASTRADAS (NOVAS)
+// ==========================================
+document.addEventListener('DOMContentLoaded', () => {
+    const catalogGrid = document.querySelector('.catalog-grid');
+    const savedCars = JSON.parse(localStorage.getItem('user_cars')) || [];
+
+    // Filtra apenas os carros cadastrados como "novo"
+    const newCars = savedCars.filter(car => car.condition === 'novo');
+
+    newCars.forEach(car => {
+        // Mapeia a categoria para o filtro (padrão 'desportivo' se não especificada)
+        const category = car.category || 'desportivo';
+
+        const carCardHTML = `
+            <div class="car-card" data-category="${category}">
+                <div class="card-img">
+                    <span class="tag">Novo</span>
+                    <img src="${car.image}" alt="${car.brand} ${car.model}" onerror="this.src='https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="card-info">
+                    <span class="brand">${car.brand}</span>
+                    <h3>${car.model}</h3>
+                    <div class="specs">
+                        <span><i class="fa-solid fa-bolt"></i> ${car.power}</span>
+                        <span><i class="fa-solid fa-gears"></i> ${car.transmission}</span>
+                        <span><i class="fa-solid fa-gas-pump"></i> Gasolina</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">${car.price}</span>
+                        <a href="modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                    </div>
+                </div>
+            </div>
+        `;
+
+        if (catalogGrid) {
+            catalogGrid.insertAdjacentHTML('beforeend', carCardHTML);
+        }
+    });
+
+    // Re-inicializa a lógica dos botões de filtro para incluir os novos cards
+    reinitFilters();
+});
+
+// Função para refazer os ouvintes dos botões de filtro após adicionar novos cards
+function reinitFilters() {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const carCards = document.querySelectorAll('.car-card');
+
+    filterButtons.forEach(button => {
+        button.onclick = () => {
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+
+            const filterValue = button.getAttribute('data-filter');
+
+            carCards.forEach(card => {
+                if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        };
+    });
+}

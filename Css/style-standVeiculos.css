@@ -362,7 +362,7 @@ header nav a:hover, header nav a.active {
     }
 
     header nav.active {
-        max-height: 320px;
+        max-height: 420px;
         opacity: 1;
         visibility: visible;
         padding: 20px 0;

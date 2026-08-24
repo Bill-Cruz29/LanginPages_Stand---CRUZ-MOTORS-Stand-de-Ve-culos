@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-AO" translate="yes">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anunciar Viatura | Cruz Motors</title>
+    <link rel="shortcut icon" href="../Favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../Css/modelos.css">
+    <link rel="stylesheet" href="../Css/cadastro_viatura.css">
+    <link rel="stylesheet" href="../Css/style-standVeiculos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+     <!-- Inicio da area de navegação -->
+    <header>
+        <div class="logo">CRUZ<span>MOTORS</span></div>
+        
+        <!-- Botão Hambúrguer -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="../index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="modelos/modelos.html">Modelos</a>
+            <a href="seminovos/seminovos.html">Seminovos</a>
+            <a href="financiamento.html">Financiamento</a>
+            <a href="Cadastro_viatura.html" class="active">+ Anunciar Viatura</a>
+            <a href="contato.html">Contactos</a>
+        </nav>
+    </header>
+    <!-- Fim da area de navegação -->
+
+    <main class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-btn" onclick="window.location.href='../index.html'"><i class="fa-solid fa-xmark"></i></button>
+
+            <!-- ETAPA 1: CADASTRO DO PROPRIETÁRIO -->
+            <form id="step-user-form" class="modal-step active">
+                <div class="modal-header">
+                    <h2><i class="fa-solid fa-user-plus"></i> Registo de Proprietário</h2>
+                    <p>Identifique-se para publicar a sua viatura na plataforma da Cruz Motors.</p>
+                </div>
+
+                <div class="input-group">
+                    <label> Nome Completo</label>
+                    <input type="text" id="user-name" placeholder="Ex: Bill Cruz" required>
+                </div>
+
+                <div class="input-group">
+                    <label> E-mail</label>
+                    <input type="email" id="user-email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label> Telefone / WhatsApp</label>
+                    <input type="tel" id="user-phone" placeholder="+244 9XX XXX XXX" required>
+                </div>
+
+                <div class="input-group">
+                    <label> NIF</label>
+                    <input type="tel" id="user-phone" placeholder="000000LA000" required>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Continuar para Dados da Viatura <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+
+            <!-- ETAPA 2: CADASTRO DA VIATURA -->
+            <form id="step-car-form" class="modal-step">
+                <div class="modal-header">
+                    <h2><i class="fa-solid fa-car"></i> Especificações da Viatura</h2>
+                    <p>Preencha os detalhes técnicos do veículo que pretende anunciar.</p>
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label><i class="fa-solid fa-font"></i> Marca</label>
+                        <input type="text" id="car-brand" placeholder="Ex: Porsche, BMW, Audi" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label><i class="fa-solid fa-car-side"></i> Modelo</label>
+                        <input type="text" id="car-model" placeholder="Ex: 911 GT3 RS, M4" required>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label><i class="fa-solid fa-coins"></i> Preço (KZ)</label>
+                        <input type="text" id="car-price" placeholder="Ex: KZ 120,000,000" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label><i class="fa-solid fa-certificate"></i> Estado do Veículo</label>
+                        <select id="car-condition" required>
+                            <option value="" disabled selected>Selecione a condição</option>
+                            <option value="novo">Novo (Ir para "Modelos")</option>
+                            <option value="seminovo">Seminovo (Ir para "Seminovos")</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label><i class="fa-solid fa-bolt"></i> Potência (CV)</label>
+                        <input type="text" id="car-power" placeholder="Ex: 510 CV" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label><i class="fa-solid fa-gears"></i> Transmissão</label>
+                        <input type="text" id="car-transmission" placeholder="Ex: Automático, PDK 7v" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label><i class="fa-solid fa-image"></i> URL da Imagem/Imagem Principal</label>
+                    <input type="url" id="car-image" placeholder="https://link-da-imagem.com/carro.jpg" required>
+                    <input type="file" id="car-image" required>
+                </div>
+
+                <div class="step-buttons">
+                    <button type="button" class="btn-back" onclick="prevStep()"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+                    <button type="submit" class="btn-submit">Publicar Viatura <i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </form>
+
+        </div>
+    </main>
+
+    <script src="../Javascript/modelos.js"></script>
+    <script src="../Javascript/cadastro_viatura.js"></script>
+    <script src="../Javascript/standVeiculos.js"></script>
+</body>
+</html>

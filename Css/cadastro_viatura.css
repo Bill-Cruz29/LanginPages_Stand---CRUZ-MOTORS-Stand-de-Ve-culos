@@ -1,0 +1,134 @@
+/* Estilo Específico da Modal de Cadastro */
+.modal-overlay {
+    min-height: 100vh;
+    background: radial-gradient(circle, rgba(20, 255, 114, 0.05) 0%, rgba(11, 12, 13, 0.95) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px 40px;
+}
+
+.modal-card {
+    background: rgba(18, 20, 22, 0.9);
+    border: 1px solid rgba(20, 255, 114, 0.3);
+    backdrop-filter: blur(15px);
+    width: 100%;
+    max-width: 580px;
+    border-radius: 12px;
+    padding: 35px;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    color: #888;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover { color: #14ff72; }
+
+.modal-step { display: none; }
+.modal-step.active { display: block; }
+
+.modal-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 22px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.modal-header h2 i { color: #14ff72; margin-right: 8px; }
+.modal-header p { font-size: 13px; color: #aaa; }
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #ddd;
+    margin-bottom: 6px;
+}
+
+.input-group label i { color: #14ff72; margin-right: 5px; }
+
+.input-group input, .input-group select {
+    background: #0b0c0d;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    padding: 12px 14px;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus, .input-group select:focus {
+    border-color: #14ff72;
+    box-shadow: 0 0 8px rgba(20, 255, 114, 0.2);
+}
+
+.step-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: #14ff72;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: #fff;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.4);
+}
+
+.btn-back {
+    width: 35%;
+    padding: 14px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn-nav-sell {
+    background: rgba(20, 255, 114, 0.15);
+    border: 1px solid #14ff72 !important;
+    color: #14ff72 !important;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
