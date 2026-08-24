@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #181a1d;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ==========================================
+    1.CARDS DE CONTACTO RÁPIDO
+   ========================================== */
+.contact-cards-grid {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.info-card {
+    background: #22262a; 
+    padding: 28px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(20, 255, 114, 0.25);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3), 0 0 15px rgba(20, 255, 114, 0.05);
+    text-align: center;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: #14ff72cb;
+    box-shadow: 0 12px 30px rgba(20, 255, 114, 0.2);
+}
+
+.info-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(20, 255, 114, 0.15);
+    color: #14ff72cb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin: 0 auto 15px;
+    border: 1px solid #14ff72cb;
+    box-shadow: 0 0 12px rgba(20, 255, 114, 0.3);
+}
+
+.info-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.info-card p, .info-card span {
+    font-size: 13.5px;
+    color: #dddddd;
+    display: block;
+}
+
+/* ==========================================
+   2. CONTAINER PRINCIPAL (FORM + MAPA)
+   ========================================== */
+.contact-main-container {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-form-section, .map-section {
+    background: #22262a;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form-section h2, .map-section h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.contact-form-section h2 i, .map-section h2 i {
+    color: #14ff72cb;
+    text-shadow: 0 0 8px rgba(20, 255, 114, 0.4);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    color: #e0e0e0;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-group label i {
+    color: #14ff72cb;
+    margin-right: 5px;
+}
+
+.input-group input, .input-group select, .input-group textarea {
+    width: 100%;
+    padding: 13px;
+    background: #16181b; /* Inputs com contraste limpo */
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group textarea {
+    resize: none;
+}
+
+.input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+    border-color: #14ff72cb;
+    box-shadow: 0 0 10px rgba(20, 255, 114, 0.3);
+    background: #111315;
+}
+
+.btn-send-message {
+    width: 100%;
+    padding: 15px;
+    background: #14ff72cb;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(20, 255, 114, 0.3);
+}
+
+.btn-send-message:hover {
+    background: #ffffff;
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+}
+
+.map-box {
+    width: 100%;
+    height: 380px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(20, 255, 114, 0.3);
+    box-shadow: 0 0 15px rgba(20, 255, 114, 0.1);
+}
+
+/* ==========================================
+   3. CHATBOX FLUTUANTE (BRILHANTE)
+   ========================================== */
+.chatbox-widget {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+}
+
+.chatbox-toggle {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background: #14ff72cb;
+    color: #000;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(20, 255, 114, 0.6);
+    transition: transform 0.3s;
+}
+
+.chatbox-toggle:hover {
+    transform: scale(1.1);
+}
+
+.chatbox-window {
+    position: absolute;
+    bottom: 75px;
+    right: 0;
+    width: 350px;
+    height: 430px;
+    background: #22262a;
+    border: 1px solid rgba(20, 255, 114, 0.3);
+    border-radius: 12px;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(20, 255, 114, 0.15);
+}
+
+.chatbox-window.active {
+    display: flex;
+}
+
+.chatbox-header {
+    background: #16181b;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.chatbox-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.chatbox-avatar {
+    width: 35px;
+    height: 35px;
+    background: #14ff72cb;
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 8px rgba(20, 255, 114, 0.4);
+}
+
+.chatbox-user h4 {
+    font-size: 14px;
+    margin: 0;
+    color: #fff;
+}
+
+.status-online {
+    font-size: 11px;
+    color: #14ff72cb;
+}
+
+.chatbox-close {
+    background: transparent;
+    border: none;
+    color: #aaa;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.chatbox-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #1c1f23;
+}
+
+.chat-message {
+    max-width: 80%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.chat-message.bot {
+    background: #2d3238;
+    color: #ffffff;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.chat-message.user {
+    background: #14ff72cb;
+    color: #000;
+    font-weight: 700;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+.chatbox-footer {
+    padding: 10px;
+    background: #16181b;
+    display: flex;
+    gap: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.chatbox-footer input {
+    flex: 1;
+    background: #22262a;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 13px;
+    outline: none;
+}
+
+.chatbox-footer button {
+    background: #14ff72cb;
+    color: #000;
+    border: none;
+    padding: 0 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   7. RODAPÉ & RESPONSIVIDADE
+   ========================================== */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111315;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #888;
+    font-size: 13px;
+}
+
+@media screen and (max-width: 850px) {
+    .contact-main-container {
+        grid-template-columns: 1fr;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

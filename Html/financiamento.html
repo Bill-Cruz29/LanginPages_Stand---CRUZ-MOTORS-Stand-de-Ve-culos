@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-AO" translate="yes">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruz Motors | Financiamento Automóvel</title>
+    <link rel="shortcut icon" href="../Favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../Css/modelos.css">
+    <link rel="stylesheet" href="../Css/financiamento.css">
+    <link rel="stylesheet" href="../Css/style-standVeiculos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Inicio da area de navegação -->
+    <header>
+        <div class="logo">CRUZ<span>MOTORS</span></div>
+        
+        <!-- Botão Hambúrguer -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="../index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="modelos/modelos.html">Modelos</a>
+            <a href="seminovos/seminovos.html">Seminovos</a>
+            <a href="financiamento.html" class="active">Financiamento</a>
+            <a href="contato.html">Contactos</a>
+        </nav>
+    </header>
+    <!-- Fim da area de navegação -->
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>SIMULADOR DE <span>FINANCIAMENTO</span></h1>
+        <p>Calcule as suas prestações mensais e solicite a pré-aprovação do seu crédito em minutos.</p>
+    </section>
+
+    <!-- Content Container -->
+    <main class="finance-container">
+        
+        <!-- Interactive Calculator -->
+        <section class="calculator-card">
+            <h2><i class="fa-solid fa-calculator"></i> Simule a sua Mensalidade</h2>
+            
+            <div class="calc-group">
+                <label for="vehicle-price"><i class="fa-solid fa-car"></i> Valor da Viatura (KZ)</label>
+                <input type="number" id="vehicle-price" value="50000000" step="5000000">
+            </div>
+
+            <div class="calc-group">
+                <label for="down-payment"><i class="fa-solid fa-wallet"></i> Valor de Entrada (KZ)</label>
+                <input type="number" id="down-payment" value="10000000" step="1000000">
+            </div>
+
+            <div class="calc-group">
+                <label for="loan-term"><i class="fa-solid fa-calendar-days"></i> Prazo de Pagamento</label>
+                <select id="loan-term">
+                    <option value="12">12 Meses (1 Ano)</option>
+                    <option value="24">24 Meses (2 Anos)</option>
+                    <option value="36" selected>36 Meses (3 Anos)</option>
+                    <option value="48">48 Meses (4 Anos)</option>
+                    <option value="60">60 Meses (5 Anos)</option>
+                </select>
+            </div>
+
+            <!-- Calculated Results -->
+            <div class="calc-results">
+                <div class="res-box">
+                    <span>Valor Financiado</span>
+                    <strong id="res-financed">KZ 40.000.000</strong>
+                </div>
+                <div class="res-box highlight">
+                    <span>Prestação Mensal Est.</span>
+                    <strong id="res-monthly">KZ 1.350.000</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credit Pre-Approval Form -->
+        <section class="credit-form-card">
+            <h2><i class="fa-solid fa-file-signature"></i> Pedido de Pré-Aprovação</h2>
+            <p>Preencha os dados e receba resposta do nosso departamento financeiro em até 24h.</p>
+
+            <form onsubmit="event.preventDefault(); alert('Pedido de financiamento enviado com sucesso! Entraremos em contacto brevemente.');">
+                <div class="input-group">
+                    <label><i class="fa-solid fa-user"></i> Nome Completo</label>
+                    <input type="text" placeholder="Seu nome completo" required>
+                </div>
+
+                <div class="input-group">
+                    <label><i class="fa-solid fa-id-card"></i> Nº do Bilhete de Identidade (BI)</label>
+                    <input type="text" placeholder="000000000XX000" required>
+                </div>
+
+                <div class="input-group">
+                    <label><i class="fa-solid fa-phone"></i> Telefone / WhatsApp</label>
+                    <input type="tel" placeholder="+244 9XX XXX XXX" required>
+                </div>
+
+                <div class="input-group">
+                    <label><i class="fa-solid fa-briefcase"></i> Situação Laboral</label>
+                    <select required>
+                        <option value="">Selecione...</option>
+                        <option value="dependente">Trabalhador por Conta d'Outrem</option>
+                        <option value="independente">Trabalhador Independente / Empresário</option>
+                        <option value="funcao_publica">Função Pública</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit-finance"><i class="fa-solid fa-paper-plane"></i> Submeter para Análise</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- How it works steps -->
+    <section class="steps-section">
+        <h2>COMO FUNCIONA O <span>PROCESSO</span></h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-sliders"></i></div>
+                <h3>1. Simulação</h3>
+                <p>Ajuste o valor de entrada e os prazos de pagamento de acordo com o seu orçamento.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-file-contract"></i></div>
+                <h3>2. Documentação</h3>
+                <p>Envio dos documentos necessários para validação do perfil bancário e análise de risco.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h3>3. Aprovação</h3>
+                <p>Aprovação célere através das nossas instituições bancárias parceiras.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-key"></i></div>
+                <h3>4. Chave na Mão</h3>
+                <p>Assinatura do contrato e entrega imediata da sua nova viatura na Cruz Motors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Cruz Motors. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../Javascript/modelos.js"></script>
+    <script src="../Javascript/standVeiculos.js"></script>
+</body>
+</html>

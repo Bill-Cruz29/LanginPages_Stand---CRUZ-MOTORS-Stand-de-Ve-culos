@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-AO" translate="yes">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruz Motors | Todos os Modelos</title>
+    <link rel="shortcut icon" href="../../Favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../Css/modelos.css">
+    <link rel="stylesheet" href="../../Css/style-standVeiculos.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Inicio da area de navegação -->
+    <header>
+        <div class="logo">CRUZ<span>MOTORS</span></div>
+        
+        <!-- Botão Hambúrguer -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="../../index.html">Início</a>
+            <a href="../sobre.html">Sobre</a>
+            <a href="../modelos/modelos.html" class="active">Modelos</a>
+            <a href="../seminovos/seminovos.html">Seminovos</a>
+            <a href="../financiamento.html">Financiamento</a>
+            <a href="../contato.html">Contactos</a>
+        </nav>
+    </header>
+    <!-- Fim da area de navegação -->
+
+    <!-- Hero Section da Página de Modelos -->
+    <section class="page-header">
+        <h1>NOSSA FROTA DE <span>EXCELÊNCIA</span></h1>
+        <p>Explore o catálogo completo de veículos disponíveis para entrega imediata.</p>
+    </section>
+
+    <!-- Filtros de Categorias -->
+    <section class="filter-container">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="desportivo">Desportivos</button>
+        <button class="filter-btn" data-filter="suv">SUVs & 4x4</button>
+        <button class="filter-btn" data-filter="sedan">Sedans de Luxo</button>
+    </section>
+
+    <!-- Grid de Veículos -->
+    <main class="catalog-grid">
+        
+        <!-- Card 1 -->
+        <div class="car-card" data-category="desportivo">
+            <div class="card-img">
+                <span class="tag">Novo</span>
+                <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" alt="BMW M4">
+            </div>
+            <div class="card-info">
+                <span class="brand">BMW</span>
+                <h3>M4 Competition</h3>
+                <div class="specs">
+                    <span><i class="fa-solid fa-bolt"></i> 510 CV</span>
+                    <span><i class="fa-solid fa-gears"></i> Automático</span>
+                    <span><i class="fa-solid fa-gas-pump"></i> Gasolina</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">KZ 150,000,000</span>
+                    <a href="../modelos/modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="car-card" data-category="desportivo">
+            <div class="card-img">
+                <span class="tag">Destaque</span>
+                <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=800&q=80" alt="Porsche GT3 RS">
+            </div>
+            <div class="card-info">
+                <span class="brand">Porsche</span>
+                <h3>911 GT3 RS</h3>
+                <div class="specs">
+                    <span><i class="fa-solid fa-bolt"></i> 525 CV</span>
+                    <span><i class="fa-solid fa-gears"></i> PDK 7v</span>
+                    <span><i class="fa-solid fa-gas-pump"></i> Gasolina</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">KZ 450,000,000</span>
+                    <a href="../modelos/modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="car-card" data-category="sedan">
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1541348263662-e082662d82da?auto=format&fit=crop&w=800&q=80" alt="Audi RS6">
+            </div>
+            <div class="card-info">
+                <span class="brand">Audi</span>
+                <h3>RS6 Avant</h3>
+                <div class="specs">
+                    <span><i class="fa-solid fa-bolt"></i> 600 CV</span>
+                    <span><i class="fa-solid fa-gears"></i> Tiptronic</span>
+                    <span><i class="fa-solid fa-gas-pump"></i> Gasolina</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">KZ 230,000,000</span>
+                    <a href="../modelos/modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="car-card" data-category="desportivo">
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Lamborghini">
+            </div>
+            <div class="card-info">
+                <span class="brand">Lamborghini</span>
+                <h3>Huracán EVO</h3>
+                <div class="specs">
+                    <span><i class="fa-solid fa-bolt"></i> 640 CV</span>
+                    <span><i class="fa-solid fa-gears"></i> LDF 7v</span>
+                    <span><i class="fa-solid fa-gas-pump"></i> Gasolina</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">KZ 650,000,000</span>
+                    <a href="../modelos/modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="car-card" data-category="suv">
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="Mercedes G63">
+            </div>
+            <div class="card-info">
+                <span class="brand">Mercedes-AMG</span>
+                <h3>G 63 V8</h3>
+                <div class="specs">
+                    <span><i class="fa-solid fa-bolt"></i> 585 CV</span>
+                    <span><i class="fa-solid fa-gears"></i> 9G-Tronic</span>
+                    <span><i class="fa-solid fa-gas-pump"></i> Gasolina</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">KZ 320,000,000</span>
+                    <a href="../modelos/modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="car-card" data-category="suv">
+            <div class="card-img">
+                <span class="tag">Novo</span>
+                <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Range Rover">
+            </div>
+            <div class="card-info">
+                <span class="brand">Land Rover</span>
+                <h3>Range Rover SV</h3>
+                <div class="specs">
+                    <span><i class="fa-solid fa-bolt"></i> 530 CV</span>
+                    <span><i class="fa-solid fa-gears"></i> Automático</span>
+                    <span><i class="fa-solid fa-gas-pump"></i> Híbrido</span>
+                </div>
+                <div class="card-footer">
+                    <span class="price">KZ 260,000,000</span>
+                    <a href="../modelos/modelos_detalhes01.html"><button class="btn-details">Ver Detalhes</button></a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Cruz Motors. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../../Javascript/modelos.js"></script>
+    <script src="../../Javascript/standVeiculos.js"></script>
+</body>
+</html>

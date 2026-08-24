@@ -1,0 +1,39 @@
+/* SEMINOVOS STYLE */   
+/* ==========================================
+   5. EXTENSÃO PARA VEÍCULOS SEMINOVOS
+   ========================================== */
+.card-img .tag-certified {
+    background: #000;
+    color: #14ff72cb;
+    border: 1px solid #14ff72cb;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.specs-extra {
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+    color: #14ff72cb;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.specs-extra span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.specs-extra i {
+    font-size: 12px;
+}
+
+/* Ajuste fino dos preços em Kwanzas */
+.card-footer .price {
+    font-size: 17px;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: 0.5px;
+}

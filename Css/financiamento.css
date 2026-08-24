@@ -1,0 +1,186 @@
+/* FINANCIAMENTO STYLES */
+/* ==========================================
+   6. PÁGINA DE FINANCIAMENTO
+   ========================================== */
+.finance-container {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.calculator-card, .credit-form-card {
+    background: #141618;
+    border-radius: 12px;
+    padding: 35px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.calculator-card h2, .credit-form-card h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.calculator-card h2 i, .credit-form-card h2 i {
+    color: #14ff72cb;
+}
+
+.calc-group {
+    margin-bottom: 20px;
+}
+
+.calc-group label {
+    display: block;
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.calc-group label i {
+    color: #14ff72cb;
+    margin-right: 5px;
+}
+
+.calc-group input, .calc-group select, .credit-form-card select {
+    width: 100%;
+    padding: 12px;
+    background: #0b0c0d;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    outline: none;
+}
+
+.calc-group input:focus, .calc-group select:focus, .credit-form-card select:focus {
+    border-color: #14ff72cb;
+}
+
+.calc-results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.res-box {
+    background: #0b0c0d;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.res-box span {
+    display: block;
+    font-size: 11px;
+    color: #888;
+    font-weight: 600;
+}
+
+.res-box strong {
+    font-size: 18px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.res-box.highlight {
+    border-color: #14ff72cb;
+    background: rgba(20, 255, 114, 0.03);
+}
+
+.res-box.highlight strong {
+    color: #14ff72cb;
+}
+
+.btn-submit-finance {
+    width: 100%;
+    padding: 14px;
+    background: #14ff72cb;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-submit-finance:hover {
+    background: #fff;
+}
+
+/* Steps Section */
+.steps-section {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.steps-section h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.steps-section h2 span {
+    color: #14ff72cb;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.step-card {
+    background: #141618;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.step-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(20, 255, 114, 0.1);
+    color: #14ff72cb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 20px;
+    border: 1px solid #14ff72cb;
+}
+
+.step-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 13px;
+    color: #888;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 900px) {
+    .finance-container {
+        grid-template-columns: 1fr;
+    }
+}

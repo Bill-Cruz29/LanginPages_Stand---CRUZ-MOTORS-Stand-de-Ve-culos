@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-AO" translate="yes">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruz Motors | BMW M4 Competition</title>
+    <link rel="shortcut icon" href="../../Favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../Css/modelos_detalhes.css">
+    <link rel="stylesheet" href="../../Css/modelos.css">
+    <link rel="stylesheet" href="../../Css/style-standVeiculos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Inicio da area de navegação -->
+    <header>
+        <div class="logo">CRUZ<span>MOTORS</span></div>
+        
+        <!-- Botão Hambúrguer -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="../../index.html">Início</a>
+            <a href="../sobre.html">Sobre</a>
+            <a href="../modelos/modelos.html">Modelos</a>
+            <a href="../seminovos/seminovos.html" class="active">Seminovos</a>
+            <a href="../financiamento.html">Financiamento</a>
+            <a href="../contato.html">Contactos</a>
+        </nav>
+    </header>
+    <!-- Fim da area de navegação -->
+
+    <!-- Breadcrumb e Voltar -->
+    <div class="breadcrumb-container">
+        <a href="../seminovos/seminovos.html" class="btn-back"><i class="fa-solid fa-arrow-left"></i> Voltar aos Modelos</a>
+    </div>
+
+    <!-- Conteúdo Principal do Veículo -->
+    <main class="product-container">
+        
+        <!-- Galeria de Imagens -->
+        <section class="gallery-section">
+            <div class="main-image">
+                <span class="badge-status"><i class="fa-solid fa-circle-check"></i> Em Stock</span>
+                <img id="featured-img" src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80" alt="BMW M4 Competition Principal">
+            </div>
+            <div class="thumbnail-list">
+                <img class="thumb active" src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=300&q=80" alt="BMW Vista Frontal" onclick="changeImage(this.src)">
+                <img class="thumb" src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=300&q=80" alt="BMW Vista Lateral" onclick="changeImage(this.src)">
+                <img class="thumb" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=300&q=80" alt="BMW Interior" onclick="changeImage(this.src)">
+                <img class="thumb" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=300&q=80" alt="BMW Detalhe Jante" onclick="changeImage(this.src)">
+            </div>
+        </section>
+
+        <!-- Informações e Ações de Compra -->
+        <section class="details-section">
+            <span class="brand-tag">BMW M SERIES</span>
+            <h1>M4 Competition Coupé</h1>
+            <p class="subtitle">2024 • 0 km • Garantia de Fábrica</p>
+
+            <div class="price-box">
+                <span class="price-label">Preço Total</span>
+                <div class="price-value">KZ 150,000,000</div>
+            </div>
+
+            <!-- Destaques Rápidos -->
+            <div class="quick-specs">
+                <div class="spec-item">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <div>
+                        <small>Aceleração</small>
+                        <strong>0-100 km/h em 3.9s</strong>
+                    </div>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <div>
+                        <small>Potência</small>
+                        <strong>510 CV / 650 Nm</strong>
+                    </div>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-gears"></i>
+                    <div>
+                        <small>Transmissão</small>
+                        <strong>M Steptronic 8v</strong>
+                    </div>
+                </div>
+                <div class="spec-item">
+                    <i class="fa-solid fa-road"></i>
+                    <div>
+                        <small>Tração</small>
+                        <strong>M xDrive Integral</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botões de Ação -->
+            <div class="action-buttons">
+                <button class="btn-buy" onclick="openModal('buy')"><i class="fa-solid fa-cart-shopping"></i> Solicitar Agora</button>
+                <button class="btn-testdrive" onclick="openModal('testdrive')"><i class="fa-solid fa-calendar-check"></i> Agendar Test-Drive</button>
+                <a href="https://wa.me/244954648250"><button class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Falar com Consultor</button></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Ficha Técnica Completa -->
+    <section class="specs-table-section">
+        <h2>ESPECIFICAÇÕES <span>TÉCNICAS</span></h2>
+        <div class="table-container">
+            <table>
+                <tr>
+                    <td><i class="fa-solid fa-car-side"></i> Carroçaria</td>
+                    <td>Coupé Desportivo</td>
+                    <td><i class="fa-solid fa-gas-pump"></i> Combustível</td>
+                    <td>Gasolina (98 Octanas)</td>
+                </tr>
+                <tr>
+                    <td><i class="fa-solid fa-microchip"></i> Cilindrada</td>
+                    <td>2.993 cm³ (6 Cilindros em Linha)</td>
+                    <td><i class="fa-solid fa-palette"></i> Cor Exterior</td>
+                    <td>Isle of Man Green</td>
+                </tr>
+                <tr>
+                    <td><i class="fa-solid fa-couch"></i> Cor Interior</td>
+                    <td>Couro Merino Preto / Carbono</td>
+                    <td><i class="fa-solid fa-shield-halved"></i> Garantia</td>
+                    <td>3 Anos Sem Limite de Km</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- Modal de Compra / Agendamento -->
+    <div id="action-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"><i class="fa-solid fa-file-signature"></i> Reservar Veículo</h2>
+            <p id="modal-desc">Preencha os dados abaixo para darmos início ao processo.</p>
+            
+            <form onsubmit="event.preventDefault(); alert('Solicitação enviada com sucesso! Um consultor entrará em contacto.'); closeModal();">
+                <div class="input-group">
+                    <label><i class="fa-solid fa-user"></i> Nome Completo</label>
+                    <input type="text" placeholder="Seu nome" required>
+                </div>
+                <div class="input-group">
+                    <label><i class="fa-solid fa-envelope"></i> E-mail</label>
+                    <input type="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <div class="input-group">
+                    <label><i class="fa-solid fa-phone"></i> Telefone / WhatsApp</label>
+                    <input type="tel" placeholder="+244 9XX XXX XXX" required>
+                </div>
+                <button type="submit" class="btn-modal-submit"><i class="fa-solid fa-paper-plane"></i> Confirmar Pedido</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Cruz Motors. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../../Javascript/modelos.js"></script>
+    <script src="../../Javascript/standVeiculos.js"></script>
+</body>
+</html>
